@@ -61,7 +61,7 @@ __Ne modifier cycle_length que si nécessaire.__
 
 * Conserver la valeur par défaut pour la majorité des installations.
 * Utiliser des cycles plus longs pour les planchers chauffants (inertie élevée).
-* Utiliser des cycles plus courts uniquement pour des charges très réactives (rare).
+* Utiliser des cycles plus courts uniquement pour des charges très réactives.
 * Éviter les valeurs extrêmes sauf cas très particulier.
 * Toujours observer le comportement du chauffage après modification.
 
@@ -78,8 +78,6 @@ L’objectif est d’éviter des comportements imprévisibles ou dangereux
 Cette protection n’empêche pas la modification, mais informe l’utilisateur.
 
 📚 Références Sinopé
-
-(À compléter lorsque tu auras validé les sources officielles)
 
 Documentation technique Sinopé – Thermostats
 
