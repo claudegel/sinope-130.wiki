@@ -1,6 +1,6 @@
 ****Attribut: cycle_length****
 
-📘 Description générale
+📘 **Description générale**
 
 cycle_length détermine la durée du cycle de chauffage utilisé par le thermostat pour activer et désactiver la charge.
 Il s’agit d’un paramètre avancé qui influence directement la manière dont l’appareil module la puissance pour maintenir la température cible.
@@ -15,7 +15,7 @@ Certains modèles fil pilote ou plancher chauffant
 
 Selon la documentation Sinopé, ce paramètre est destiné aux installateurs ou aux utilisateurs avancés, car il modifie le comportement interne du thermostat.
 
-⚠️ Pourquoi cet attribut est considéré comme risqué
+⚠️ **Pourquoi cet attribut est considéré comme risqué**
 
 Modifier cycle_length peut entraîner :
 
@@ -28,7 +28,7 @@ Modifier cycle_length peut entraîner :
 
 ****Sinopé recommande généralement de ne modifier ce paramètre que si l’on comprend parfaitement son impact.****
 
-🔢 Valeurs possibles
+🔢 **Valeurs possibles**
 
 (À valider avec la documentation Sinopé pour chaque modèle)
 
@@ -42,7 +42,7 @@ Valeur par défaut : 15 secondes
 
 ****Certaines variantes Zigbee ou Wi‑Fi peuvent avoir des plages différentes.****
 
-🧠 Comportement attendu
+🧠 **Comportement attendu**
 
 Lorsque cycle_length est modifié :
 
@@ -65,7 +65,7 @@ __Ne modifier cycle_length que si nécessaire.__
 * Éviter les valeurs extrêmes sauf cas très particulier.
 * Toujours observer le comportement du chauffage après modification.
 
-🛠 Notes spécifiques à Home Assistant (Neviweb130)
+🛠 **Notes spécifiques à Home Assistant (Neviweb130)**
 
 L’intégration Neviweb130 classe cycle_length comme attribut risqué dans RISKY_ATTRIBUTES.
 
