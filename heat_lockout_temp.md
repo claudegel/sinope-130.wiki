@@ -1,3 +1,5 @@
+****Attribut: heat_lockout_temp****
+
 📘 **Description générale**
 
 heat_lockout_temp est un paramètre avancé disponible sur les thermostats Sinopé TH65xxWF (modèles Heat/Cool).
