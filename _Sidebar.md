@@ -1,4 +1,4 @@
-⚠️ Attributs risqués
+⚠️ Attributs risqués:
 
 * cycle_length
 * cool_lockout_temp
